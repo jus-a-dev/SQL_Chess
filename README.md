@@ -2,9 +2,9 @@
 
 > Play chess — and watch every move translated into real SQL queries in real time.
 
-[![Deploy to GitHub Pages](https://github.com/Devn913/SQL_Chess/actions/workflows/deploy.yml/badge.svg)](https://github.com/Devn913/SQL_Chess/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/jus-a-dev/SQL_Chess/actions/workflows/deploy.yml/badge.svg)](https://github.com/jus-a-dev/SQL_Chess/actions/workflows/deploy.yml)
 
-**Live demo:** https://devn913.github.io/SQL_Chess/
+**Live demo:** https://jus-a-dev.github.io/SQL_Chess/
 
 ---
 
@@ -56,7 +56,7 @@ No build step required — it's a plain HTML/CSS/JS site.
 
 ```bash
 # Clone and open
-git clone https://github.com/Devn913/SQL_Chess.git
+git clone https://github.com/jus-a-dev/SQL_Chess.git
 cd SQL_Chess
 # Open index.html in your browser, or serve with any static server:
 npx serve .
